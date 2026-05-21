@@ -1,0 +1,65 @@
+IGDB 에서 알 수 있는것
+[
+    {
+        "id": 119133,
+        "aggregated_rating": 96.9,
+		// 게임 점수
+        "aggregated_rating_count": 10,
+		// 게임 점수 참여한 기관 수
+
+        "alternative_names": [24917,79656,83944,123543,130570],
+		// 다른 이름들
+
+        "external_games": [엄청많음],
+		// 엄청 많지만 external_games.external_game_source = 1 만 스팀 id 여서 이것만필요
+
+        "first_release_date": 1645747200,
+		// 게임자체의 첫 출시일(아래 release_dates 의 첫번째과 같음)
+
+        "game_engines": [1891],
+		// 게임에 사용된 엔진
+
+        "game_modes": [1,2,3],
+		// 싱글, 멀티플레이, 코옵, 화면분할, 배틀로얄 등 (다른곳에서 동일정보 있어보임)
+
+        "genres": [12,31],
+		// 게임 장르 어드밴쳐, 포인트앤클릭, 등등 많음
+
+        "involved_companies": [334813,334814],
+		// 개발사	(내부로 들어가보면, 무슨게임개발했는지 알 수 있음.)
+        "keywords": [72, 98, 개많음],
+		// 키워드
+        "multiplayer_modes": [28375],
+		// 랜, 온라인, 오프라인 가능여부, 인원수 등
+        "name": "Elden Ring",
+		// 이름
+        "platforms": [169,48,508,6,167,49],
+		// 플랫폼
+        "player_perspectives": [2],
+		// 플레이어 시점 1인칭, 3인칭, 버드뷰, VR 등
+        "rating": 93.53528474458825,
+		// IGDB 내 유저 평균평점
+        "release_dates": [831464,831465,831466,831467,831468,828116],
+		// 각종 플랫폼에 추가된 날짜
+        "similar_games": [2155,2368,23733,1942,103329,119171,7346,472,19560,3025],
+		// 비슷한 게임 (IGDB id)
+        "storyline": "Elden Ring takes place in the Lands Between, a fictional realm over which several demigods rule. It was previously ruled over by the immortal Queen Marika, who acted as keeper of the Elden Ring, a powerful force that manifested itself as the physical concept of order. When Marika shattered the Elden Ring and disappeared, her demigod children began fighting over pieces of the Ring in an event called The Shattering. Each demigod has a shard of the Ring called a Great Rune, which corrupts them with power. In the game, the player character is a Tarnished, one of a group of exiles from the Lands Between who are summoned back after the Shattering. The player must traverse the realm to repair the Elden Ring and become the Elden Lord.",
+		// 게임 스토리 설명
+        "summary": "Elden Ring is an action RPG developed by FromSoftware and published by Bandai Namco Entertainment, released in February 2022. Directed by Hidetaka Miyazaki, with world-building contributions from novelist George R. R. Martin, the game features an expansive open world called the Lands Between. Players assume the role of a customisable character known as the Tarnished, who must explore this world, battle formidable enemies, and seek to restore the Elden Ring to become the Elden Lord.\n\nThe game builds on the challenging gameplay mechanics familiar from the Dark Souls series but introduces a more open-ended structure with vast exploration, dynamic weather, and a day-night cycle. It offers deep lore, complex characters, and an interconnected world filled with secrets, dungeons, and powerful bosses.",
+		// 게임설명
+        "tags": [1,17,38,268435468,268435487,536870984,],
+		// 테마, 장르, 키워드, 게임, 플레이어시점, 다 합친거임
+        "themes": [1,17,38],
+		// 1.액션, 17.판타지, 파티, 워페이스, 오픈월드, 샌드박스, 교육, 드라마 등
+
+        "updated_at": 1779014874,
+		// 업데이트날짜
+        "url": "https://www.igdb.com/games/elden-ring",
+		// igdb 내 웹
+
+        "checksum": "b2692874-6b0f-dc2a-3d90-d92f6cd3a2f7",
+		// 변경유무 확인용
+        "language_supports": [211093,211095,],
+		// 지원 언어
+    }
+]

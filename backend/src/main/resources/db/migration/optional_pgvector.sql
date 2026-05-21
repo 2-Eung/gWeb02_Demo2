@@ -1,0 +1,12 @@
+-- Optional migration for environments where pgvector is installed and the
+-- executing database role is allowed to create extensions.
+--
+-- Run manually as a PostgreSQL superuser or database owner:
+--
+--   CREATE EXTENSION IF NOT EXISTS vector;
+--   ALTER TABLE embeddings
+--     ALTER COLUMN embedding TYPE vector(1024)
+--     USING embedding::vector(1024);
+--
+-- The default V1 migration uses REAL[] so local development does not require
+-- superuser privileges.

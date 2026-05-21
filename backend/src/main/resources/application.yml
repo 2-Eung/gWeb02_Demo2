@@ -1,0 +1,64 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  config:
+    import:
+      - optional:file:../.env[.properties]
+      - optional:file:.env[.properties]
+  application:
+    name: game-data-platform
+  datasource:
+    url: ${POSTGRES_URL:jdbc:h2:mem:game_data;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1}
+    username: ${POSTGRES_USER:sa}
+    password: ${POSTGRES_PASSWORD:}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+  flyway:
+    enabled: ${FLYWAY_ENABLED:false}
+    locations: classpath:db/migration
+  neo4j:
+    uri: ${NEO4J_URI:bolt://localhost:7687}
+    authentication:
+      username: ${NEO4J_USER:neo4j}
+      password: ${NEO4J_PASSWORD:change_me}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+platform:
+  steam:
+    api-key: ${STEAM_API_KEY:}
+    country: ${STEAM_COUNTRY:KR}
+    language: ${STEAM_LANGUAGE:koreana}
+    currency: ${STEAM_CURRENCY:KRW}
+  igdb:
+    client-id: ${IGDB_CLIENT_ID:}
+    client-secret: ${IGDB_CLIENT_SECRET:}
+    base-url: ${IGDB_BASE_URL:https://api.igdb.com/v4}
+    twitch-token-url: ${TWITCH_TOKEN_URL:https://id.twitch.tv/oauth2/token}
+  ollama:
+    base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+    chat-model: ${OLLAMA_CHAT_MODEL:gemma4:e2b}
+    embedding-model: ${OLLAMA_EMBEDDING_MODEL:bge-m3}
+  ingestion:
+    steam-enabled: ${INGESTION_STEAM_ENABLED:true}
+    igdb-enabled: ${INGESTION_IGDB_ENABLED:true}
+    default-rate-limit-per-minute: ${INGESTION_DEFAULT_RATE_LIMIT_PER_MINUTE:60}
+    steam-appdetails-min-interval-ms: ${INGESTION_STEAM_APPDETAILS_MIN_INTERVAL_MS:1000}
+    steam-reviews-min-interval-ms: ${INGESTION_STEAM_REVIEWS_MIN_INTERVAL_MS:1000}
+    steam-current-players-min-interval-ms: ${INGESTION_STEAM_CURRENT_PLAYERS_MIN_INTERVAL_MS:1000}
+    steam-charts-min-interval-ms: ${INGESTION_STEAM_CHARTS_MIN_INTERVAL_MS:5000}
+    igdb-min-interval-ms: ${INGESTION_IGDB_MIN_INTERVAL_MS:250}
+    twitch-token-min-interval-ms: ${INGESTION_TWITCH_TOKEN_MIN_INTERVAL_MS:1000}
+    scheduler-enabled: ${INGESTION_SCHEDULER_ENABLED:false}
+    scheduler-initial-delay-ms: ${INGESTION_SCHEDULER_INITIAL_DELAY_MS:60000}
+    scheduler-fixed-delay-ms: ${INGESTION_SCHEDULER_FIXED_DELAY_MS:3600000}
+    steam-charts-scheduler-enabled: ${INGESTION_STEAM_CHARTS_SCHEDULER_ENABLED:false}
+    steam-charts-scheduler-initial-delay-ms: ${INGESTION_STEAM_CHARTS_SCHEDULER_INITIAL_DELAY_MS:30000}
+    steam-charts-scheduler-fixed-delay-ms: ${INGESTION_STEAM_CHARTS_SCHEDULER_FIXED_DELAY_MS:3600000}
